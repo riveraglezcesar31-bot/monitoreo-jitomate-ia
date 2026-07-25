@@ -1,0 +1,13 @@
+# Entorno virtual
+venv/
+
+# Credenciales de Telegram
+telegram_config.py
+
+# Imágenes de prueba y procesadas
+imagenes/*
+imagenes_procesadas/*
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
